@@ -1,0 +1,25 @@
+.button{
+    
+    background-color: yellow;
+    padding: 15px 30px;
+    transform : none !important;
+    margin : 2px;
+    border-color: brown;
+}
+#btn13{
+    font-size: small;
+}
+#btn12{
+    font-size: large;
+}
+body{
+    align-content: center;
+    position : relative;
+    left : 200px;
+}
+/*.Player1{
+    text-align : left;
+}
+.Player2{
+    text-align:  
+}
